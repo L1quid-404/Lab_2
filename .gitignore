@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Віртуальне середовище
+venv/
+.env/
+.bachynskyi_*/
+
+# Docker
+*.tar
+*.img
+*.pid
+
+# Системні файли
+.DS_Store
+Thumbs.db
+
+# IDE / редактори
+.vscode/
+.idea/
